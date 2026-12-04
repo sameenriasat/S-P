@@ -51,7 +51,6 @@ Academic Group Project – Data Analysis
 
 ## Team Members
 - Sameen Riasat Siam
-- Sadia Jannat
 - Md Wayez
 - Ridowan Ahamed
 
